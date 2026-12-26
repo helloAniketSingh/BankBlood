@@ -146,5 +146,5 @@ return [
 
 ## 📄 License
 
-This project was created by **Aniket Singh** ([@ThakurAniketSingh](https://github.com/ThakurAniketSingh)). Feel free to explore, learn from, and adapt it!
+This project was created by **Aniket Singh** ([@helloAniketSingh](https://github.com/helloAniketSingh)). Feel free to explore, learn from, and adapt it!
 
